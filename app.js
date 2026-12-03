@@ -20,6 +20,13 @@
   $("mark").textContent = S.initials;
   $("brandName").textContent = S.name;
   $("heroLoc").textContent = S.location;
+  if (S.photo) {
+    var av = $("avatar");
+    av.alt = "Portrait of " + S.name;
+    av.addEventListener("error", function () { av.hidden = true; });
+    av.src = S.photo;
+    av.hidden = false;
+  }
   $("heroName").textContent = S.name;
   $("heroTag").textContent = S.tagline;
   $("footName").textContent = "© " + new Date().getFullYear() + " " + S.name;

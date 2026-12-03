@@ -2,6 +2,7 @@
 window.SITE = {
   name: "Tahmina Akter Bhuya Mita",
   initials: "TM",
+  photo: "photo.jpg", // profile photo (from her Google Scholar profile); set to "" to hide
   location: "Brooklyn, New York",
   github: "tahminaaktermita92-hub",
   scholar: "https://scholar.google.com/citations?user=JwQQTcMAAAAJ&hl=en",
